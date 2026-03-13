@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato | Clínica Reabilitar</title>
+  <meta
+    name="description"
+    content="Entre em contato com a Clínica Reabilitar, envie sua mensagem e tire dúvidas sobre consultas, unidades e atendimentos."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="contato.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__content">
+      <a href="index.html" class="header__logo" aria-label="Ir para a página inicial">
+        <img src="assets/logo-reabilitar.png" alt="Logo da Clínica Reabilitar" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="nav__link">Início</a>
+        <a href="a-clinica.html" class="nav__link">A Clínica</a>
+        <a href="especialidades.html" class="nav__link">Especialidades</a>
+        <a href="equipe.html" class="nav__link">Equipe</a>
+        <a href="unidades.html" class="nav__link">Unidades</a>
+        <a href="contato.html" class="nav__link active">Contato</a>
+      </nav>
+
+      <a href="https://wa.me/5500000000000" class="btn btn--primary header__cta">
+        <span class="btn__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.32.56 3.57.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.19 2.45.56 3.57a1 1 0 0 1-.24 1.02l-2.2 2.2z"/>
+          </svg>
+        </span>
+        Agendar Consulta
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-page">
+      <div class="container">
+        <div class="hero-page__content">
+          <h1>Entre em Contato</h1>
+          <p>
+            Estamos prontos para atendê-lo. Escolha a melhor forma de falar conosco.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section">
+      <div class="container contact__grid">
+        <div class="contact-form-wrap">
+          <h2>Envie sua mensagem</h2>
+
+          <form class="contact-form">
+            <div class="form-group">
+              <label for="nome">Nome Completo *</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="telefone">Telefone *</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(31) 00000-0000" required />
+            </div>
+
+            <div class="form-group">
+              <label for="unidade">Unidade de Preferência</label>
+              <div class="select-wrap">
+                <select id="unidade" name="unidade">
+                  <option selected disabled>Selecione uma unidade</option>
+                  <option>Vespasiano</option>
+                  <option>Lagoa Santa</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem *</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="6"
+                placeholder="Como podemos ajudá-lo?"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              <span class="btn__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2.01 21 23 12 2.01 3 2 10l15 2-15 2z"/>
+                </svg>
+              </span>
+              Enviar Mensagem
+            </button>
+          </form>
+        </div>
+
+        <div class="contact-info-wrap">
+          <h2>Informações de Contato</h2>
+          <p class="contact-info-wrap__text">
+            Entre em contato através de nossos canais ou visite uma de nossas unidades.
+          </p>
+
+          <article class="info-card">
+            <h3>Unidade Vespasiano</h3>
+
+            <ul class="info-list">
+              <li>
+                <span class="info-list__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/>
+                  </svg>
+                </span>
+                <div>
+                  Rua Exemplo, 123, Centro<br />
+                  Vespasiano - MG, 33200-000
+                </div>
+              </li>
+
+              <li>
+                <span class="info-list__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.32.56 3.57.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.19 2.45.56 3.57a1 1 0 0 1-.24 1.02l-2.2 2.2z"/>
+                  </svg>
+                </span>
+                <div>(31) 0000-0000</div>
+              </li>
+
+              <li>
+                <span class="info-list__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 1a11 11 0 1 0 11 11A11.01 11.01 0 0 0 12 1zm1 11.41 3.29 3.3-1.41 1.41L11 13V6h2z"/>
+                  </svg>
+                </span>
+                <div>
+                  Seg-Sex: 7h às 19h<br />
+                  Sáb: 8h às 12h
+                </div>
+              </li>
+
+              <li>
+                <span class="info-list__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                  </svg>
+                </span>
+                <a href="https://wa.me/5500000000000" class="info-link">WhatsApp Vespasiano</a>
+              </li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3>Unidade Lagoa Santa</h3>
+
+            <ul class="info-list">
+              <li>
+                <span class="info-list__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/>
+                  </svg>
+                </span>
+                <div>
+                  Av. Exemplo, 456, Centro<br />
+                  Lagoa Santa - MG, 33400-000
+                </div>
+              </li>
+
+              <li>
+                <span class="info-list__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.32.56 3.57.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.19 2.45.56 3.57a1 1 0 0 1-.24 1.02l-2.2 2.2z"/>
+                  </svg>
+                </span>
+                <div>(31) 0000-0000</div>
+              </li>
+
+              <li>
+                <span class="info-list__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 1a11 11 0 1 0 11 11A11.01 11.01 0 0 0 12 1zm1 11.41 3.29 3.3-1.41 1.41L11 13V6h2z"/>
+                  </svg>
+                </span>
+                <div>
+                  Seg-Sex: 7h às 19h<br />
+                  Sáb: 8h às 12h
+                </div>
+              </li>
+
+              <li>
+                <span class="info-list__icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                  </svg>
+                </span>
+                <a href="https://wa.me/5500000000000" class="info-link">WhatsApp Lagoa Santa</a>
+              </li>
+            </ul>
+          </article>
+
+          <div class="email-bar">
+            <span class="email-bar__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+              </svg>
+            </span>
+            <a href="mailto:contato@clinicareabilitar.com.br">contato@clinicareabilitar.com.br</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Perguntas Frequentes</h2>
+          <p>Tire suas dúvidas sobre nossos serviços</p>
+        </div>
+
+        <div class="faq__list">
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Como agendar uma consulta?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Você pode agendar entrando em contato pelo WhatsApp, telefone ou preenchendo o formulário desta página.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Qual a duração das sessões?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                A duração pode variar conforme o tratamento, mas em geral as sessões têm entre 40 e 60 minutos.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Vocês atendem por convênio?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Consulte nossa equipe para verificar convênios, parcerias e formas de atendimento disponíveis.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>É necessário encaminhamento médico?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Em alguns casos pode ser recomendado. Nossa equipe pode orientar você conforme a especialidade desejada.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Quantas sessões são necessárias?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Isso depende da avaliação individual e do objetivo do tratamento. Cada plano é definido de forma personalizada.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo-box">
+          <img src="assets/logo-reabilitar.png" alt="Logo da Clínica Reabilitar" />
+        </div>
+        <p>
+          Cuidado especializado para sua saúde, movimento e qualidade de vida.
+        </p>
+
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm11 1.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13 22v-8h3l1-4h-4V8c0-1.16.31-2 2-2h2V2.5c-.35-.05-1.55-.15-2.95-.15-2.92 0-4.92 1.78-4.92 5.05V10H6v4h3v8h4z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <h3>Links Rápidos</h3>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="a-clinica.html">A Clínica</a></li>
+          <li><a href="especialidades.html">Especialidades</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__unit">
+        <h3>Vespasiano</h3>
+        <ul>
+          <li>Rua Exemplo, 123, Centro, Vespasiano - MG</li>
+          <li>(31) 0000-0000</li>
+          <li>Seg-Sex: 7h às 19h<br />Sáb: 8h às 12h</li>
+        </ul>
+      </div>
+
+      <div class="footer__unit">
+        <h3>Lagoa Santa</h3>
+        <ul>
+          <li>Av. Exemplo, 456, Centro, Lagoa Santa - MG</li>
+          <li>(31) 0000-0000</li>
+          <li>Seg-Sex: 7h às 19h<br />Sáb: 8h às 12h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 Clínica Reabilitar - Fisioterapia e Pilates. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/5500000000000"
+    class="whatsapp-float"
+    aria-label="Falar no WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.04 4C9.41 4 4 9.19 4 15.61c0 2.1.59 4.16 1.7 5.96L4 28l6.63-1.67a12.24 12.24 0 0 0 5.41 1.28h.01C22.67 27.61 28 22.42 28 16S22.67 4 16.04 4zm6.99 17.04c-.3.83-1.77 1.58-2.44 1.63-.63.05-1.43.07-2.3-.2-.53-.16-1.2-.4-2.07-.76-3.64-1.56-6-5.2-6.18-5.44-.18-.24-1.47-1.9-1.47-3.63 0-1.73.91-2.58 1.23-2.93.32-.35.7-.44.94-.44.24 0 .47 0 .67.01.22.01.51-.08.8.61.3.72 1.02 2.48 1.11 2.66.09.18.15.39.03.63-.12.24-.18.39-.36.59-.18.2-.37.44-.53.59-.18.18-.36.37-.15.73.21.36.95 1.54 2.03 2.49 1.39 1.23 2.55 1.61 2.91 1.79.36.18.57.15.78-.09.21-.24.9-1.02 1.14-1.37.24-.35.48-.3.8-.18.33.12 2.07.96 2.42 1.14.35.18.59.27.68.42.09.15.09.87-.21 1.7z"/>
+    </svg>
+  </a>
+
+  <script src="contato.js"></script>
+</body>
+</html>

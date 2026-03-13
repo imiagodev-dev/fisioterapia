@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Clínica | Clínica Reabilitar</title>
+  <meta
+    name="description"
+    content="Conheça a história, missão, visão, propósito e valores da Clínica Reabilitar em Vespasiano e Lagoa Santa."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="a-clinica.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__content">
+      <a href="index.html" class="header__logo" aria-label="Ir para a página inicial">
+        <img src="assets/logo-reabilitar.png" alt="Logo da Clínica Reabilitar" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <a href="index.html" class="nav__link">Início</a>
+        <a href="a-clinica.html" class="nav__link active">A Clínica</a>
+        <a href="especialidades.html" class="nav__link">Especialidades</a>
+        <a href="equipe.html" class="nav__link">Equipe</a>
+        <a href="unidades.html" class="nav__link">Unidades</a>
+        <a href="contato.html" class="nav__link">Contato</a>
+      </nav>
+
+      <a href="https://wa.me/5500000000000" class="btn btn--primary header__cta">
+        <span class="btn__icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.32.56 3.57.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.19 2.45.56 3.57a1 1 0 0 1-.24 1.02l-2.2 2.2z"/>
+          </svg>
+        </span>
+        Agendar Consulta
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-page">
+      <div class="container">
+        <div class="hero-page__content">
+          <h1>Sobre a Clínica Reabilitar</h1>
+          <p>
+            Referência em fisioterapia e pilates, oferecendo cuidado especializado e
+            humanizado para sua saúde e qualidade de vida.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="history section">
+      <div class="container history__grid">
+        <div class="history__media">
+          <div class="showcase-card">
+            <div class="showcase-card__image-wrap">
+              <img
+                src="assets/clinica-historia.jpg"
+                alt="Atendimento de ortopedia na Clínica Reabilitar"
+              />
+            </div>
+            <div class="showcase-card__footer">Ortopedia</div>
+          </div>
+        </div>
+
+        <div class="history__content">
+          <h2>Nossa História</h2>
+          <p>
+            A Clínica Reabilitar nasceu da visão de proporcionar um atendimento
+            diferenciado em fisioterapia e pilates, unindo expertise técnica com
+            cuidado humanizado.
+          </p>
+          <p>
+            Com unidades estrategicamente localizadas em Vespasiano e Lagoa Santa,
+            atendemos pacientes de toda a região metropolitana de Belo Horizonte,
+            oferecendo tratamentos personalizados e resultados comprovados.
+          </p>
+          <p>
+            Nossa missão é promover saúde, movimento e qualidade de vida através de
+            um atendimento multidisciplinar, focado nas necessidades individuais de
+            cada paciente.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats section section--compact">
+      <div class="container">
+        <div class="stats__grid">
+          <article class="stat-card">
+            <strong>10+</strong>
+            <span>Anos de Experiência</span>
+          </article>
+
+          <article class="stat-card">
+            <strong>15+</strong>
+            <span>Profissionais</span>
+          </article>
+
+          <article class="stat-card">
+            <strong>8</strong>
+            <span>Especialidades</span>
+          </article>
+
+          <article class="stat-card">
+            <strong>2</strong>
+            <span>Unidades</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="values section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Nossos Valores</h2>
+          <p>Princípios que guiam nosso trabalho e compromisso com você</p>
+        </div>
+
+        <div class="values__grid">
+          <article class="value-item">
+            <div class="value-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10z"/>
+              </svg>
+            </div>
+            <h3>Humanização</h3>
+            <p>Tratamento acolhedor e personalizado para cada paciente</p>
+          </article>
+
+          <article class="value-item">
+            <div class="value-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2 7 4v5c0 4.08 2.72 7.85 5 9 2.28-1.15 5-4.92 5-9V4l-5-2zm0 3.18 2 0.8V9c0 2.67-1.55 5.14-2 5.65-.45-.51-2-2.98-2-5.65V5.98l2-.8z"/>
+              </svg>
+            </div>
+            <h3>Excelência</h3>
+            <p>Compromisso com a qualidade e resultados comprovados</p>
+          </article>
+
+          <article class="value-item">
+            <div class="value-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M16 11c1.66 0 2.99-1.57 2.99-3.5S17.66 4 16 4s-3 1.57-3 3.5S14.34 11 16 11zM8 11c1.66 0 2.99-1.57 2.99-3.5S9.66 4 8 4 5 5.57 5 7.5 6.34 11 8 11zm0 2c-2.33 0-7 1.17-7 3.5V20h14v-3.5C15 14.17 10.33 13 8 13zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.94 1.97 3.45V20h6v-3.5c0-2.33-4.67-3.5-7-3.5z"/>
+              </svg>
+            </div>
+            <h3>Equipe Multidisciplinar</h3>
+            <p>Profissionais especializados trabalhando de forma integrada</p>
+          </article>
+
+          <article class="value-item">
+            <div class="value-item__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2 4 5v6c0 5.55 3.84 10.74 8 12 4.16-1.26 8-6.45 8-12V5l-8-3zm0 5 4 2v2c0 3.87-2.13 7.19-4 8.48C10.13 18.19 8 14.87 8 11V9l4-2z"/>
+              </svg>
+            </div>
+            <h3>Confiança</h3>
+            <p>Transparência e ética em todos os nossos atendimentos</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why section-dark">
+      <div class="container why__grid">
+        <div class="why__content">
+          <h2>Por que escolher a Reabilitar?</h2>
+          <p>
+            Somos mais do que uma clínica de fisioterapia. Somos parceiros na sua
+            jornada de recuperação e melhoria da qualidade de vida.
+          </p>
+
+          <ul class="reasons-list">
+            <li>Atendimento humanizado e personalizado</li>
+            <li>Equipamentos modernos e tecnologia de ponta</li>
+            <li>Profissionais altamente qualificados</li>
+            <li>Acompanhamento individualizado</li>
+            <li>Ambiente acolhedor e confortável</li>
+            <li>Localização estratégica em duas cidades</li>
+          </ul>
+        </div>
+
+        <div class="why__media">
+          <div class="showcase-card showcase-card--secondary">
+            <div class="showcase-card__image-wrap">
+              <img
+                src="assets/clinica-pilates.jpg"
+                alt="Sessão de pilates clínico na Clínica Reabilitar"
+              />
+            </div>
+            <div class="showcase-card__footer">Pilates</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles section">
+      <div class="container">
+        <div class="principles__grid">
+          <article class="principle-card">
+            <div class="principle-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3a9 9 0 1 0 9 9 9.01 9.01 0 0 0-9-9zm0 13.2A4.2 4.2 0 1 1 16.2 12 4.2 4.2 0 0 1 12 16.2zm0-6.4A2.2 2.2 0 1 0 14.2 12 2.2 2.2 0 0 0 12 9.8z"/>
+              </svg>
+            </div>
+            <h3>Missão</h3>
+            <p>
+              Promover saúde, movimento e qualidade de vida através de tratamentos
+              personalizados e humanizados, com excelência técnica e cuidado integral.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 3h7v7h-2V6.41l-8.29 8.3-1.42-1.42 8.3-8.29H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/>
+              </svg>
+            </div>
+            <h3>Visão</h3>
+            <p>
+              Ser referência em fisioterapia e pilates na região, reconhecida pela
+              qualidade do atendimento, resultados efetivos e compromisso com o paciente.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.65A4 4 0 0 1 19 11c0 5.65-7 10-7 10z"/>
+              </svg>
+            </div>
+            <h3>Propósito</h3>
+            <p>
+              Transformar vidas através do movimento, devolvendo autonomia, saúde e
+              bem-estar para cada pessoa que confia em nosso trabalho.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo-box">
+          <img src="assets/logo-reabilitar.png" alt="Logo da Clínica Reabilitar" />
+        </div>
+        <p>
+          Cuidado especializado para sua saúde, movimento e qualidade de vida.
+        </p>
+
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm11 1.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M13 22v-8h3l1-4h-4V8c0-1.16.31-2 2-2h2V2.5c-.35-.05-1.55-.15-2.95-.15-2.92 0-4.92 1.78-4.92 5.05V10H6v4h3v8h4z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <h3>Links Rápidos</h3>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="a-clinica.html">A Clínica</a></li>
+          <li><a href="especialidades.html">Especialidades</a></li>
+          <li><a href="equipe.html">Equipe</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__unit">
+        <h3>Vespasiano</h3>
+        <ul>
+          <li>Rua Exemplo, 123, Centro, Vespasiano - MG</li>
+          <li>(31) 0000-0000</li>
+          <li>Seg-Sex: 7h às 19h<br />Sáb: 8h às 12h</li>
+        </ul>
+      </div>
+
+      <div class="footer__unit">
+        <h3>Lagoa Santa</h3>
+        <ul>
+          <li>Av. Exemplo, 456, Centro, Lagoa Santa - MG</li>
+          <li>(31) 0000-0000</li>
+          <li>Seg-Sex: 7h às 19h<br />Sáb: 8h às 12h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 Clínica Reabilitar - Fisioterapia e Pilates. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/5500000000000"
+    class="whatsapp-float"
+    aria-label="Falar no WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.04 4C9.41 4 4 9.19 4 15.61c0 2.1.59 4.16 1.7 5.96L4 28l6.63-1.67a12.24 12.24 0 0 0 5.41 1.28h.01C22.67 27.61 28 22.42 28 16S22.67 4 16.04 4zm6.99 17.04c-.3.83-1.77 1.58-2.44 1.63-.63.05-1.43.07-2.3-.2-.53-.16-1.2-.4-2.07-.76-3.64-1.56-6-5.2-6.18-5.44-.18-.24-1.47-1.9-1.47-3.63 0-1.73.91-2.58 1.23-2.93.32-.35.7-.44.94-.44.24 0 .47 0 .67.01.22.01.51-.08.8.61.3.72 1.02 2.48 1.11 2.66.09.18.15.39.03.63-.12.24-.18.39-.36.59-.18.2-.37.44-.53.59-.18.18-.36.37-.15.73.21.36.95 1.54 2.03 2.49 1.39 1.23 2.55 1.61 2.91 1.79.36.18.57.15.78-.09.21-.24.9-1.02 1.14-1.37.24-.35.48-.3.8-.18.33.12 2.07.96 2.42 1.14.35.18.59.27.68.42.09.15.09.87-.21 1.7z"/>
+    </svg>
+  </a>
+
+  <script src="a-clinica.js"></script>
+</body>
+</html>
